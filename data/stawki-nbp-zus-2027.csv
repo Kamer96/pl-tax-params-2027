@@ -1,0 +1,30 @@
+kategoria,parametr,wartosc,jednostka,okres,zrodlo
+placa_minimalna,Placa minimalna brutto,4950.00,PLN/mc,2027-01-01,Dz.U. 2026 poz. 1213
+placa_minimalna,"Placa minimalna netto (UoP standard, PIT-2, bez PPK)",3703.93,PLN/mc,2027-01-01,DataRadar24 / MF
+placa_minimalna,Minimalna stawka godzinowa brutto,32.30,PLN/h,2027-01-01,Dz.U. 2026 poz. 1213
+placa_minimalna,Koszt pracodawcy (bez PPK),5963.76,PLN/mc,2027-01-01,ZUS / MF
+zus_jdg,Prognozowane przecietne wynagrodzenie,10033.00,PLN/mc,2027,Ustawa budzetowa 2027
+zus_jdg,Duzy ZUS podstawa (60%),6019.80,PLN/mc,2027,zus.pl
+zus_jdg,Duzy ZUS razem z chorobowym (bez zdrowotnej),2052.15,PLN/mc,2027,zus.pl
+zus_jdg,Duzy ZUS razem bez chorobowego (bez zdrowotnej),1904.66,PLN/mc,2027,zus.pl
+zus_jdg,Preferencyjny ZUS podstawa (30%),1485.00,PLN/mc,2027,zus.pl
+zus_jdg,Preferencyjny ZUS z chorobowym (bez zdrowotnej),469.85,PLN/mc,2027,zus.pl
+zus_jdg,Preferencyjny ZUS bez chorobowego (bez zdrowotnej),433.47,PLN/mc,2027,zus.pl
+zdrowotna,Minimalna skladka zdrowotna za styczen 2027,432.54,PLN/mc,2027-01,zus.pl
+zdrowotna,Minimalna skladka zdrowotna od lutego 2027 (9% z 100% min.),445.50,PLN/mc,2027-02..2028-01,zus.pl
+zdrowotna,Limit odliczenia skladki zdrowotnej (podatek liniowy),15100.00,PLN/rok,2027,M.P. poz. 1163
+limity_podatkowe,Kwota wolna PIT,30000.00,PLN/rok,2027,podatki.gov.pl
+limity_podatkowe,Drugi prog podatkowy PIT (32%),120000.00,PLN/rok,2027,podatki.gov.pl
+limity_podatkowe,Kurs EUR NBP z 1.10.2026 (Tabela 191/A/NBP/2026),4.3770,PLN/EUR,2026-10-01,nbp.pl
+limity_podatkowe,Limit malego podatnika i ryczaltu (2 mln EUR),8754000.00,PLN/rok,2027,podatki.gov.pl
+limity_podatkowe,Limit ryczaltu kwartalnego (200 tys. EUR),875400.00,PLN/rok,2027,podatki.gov.pl
+limity_podatkowe,Limit dzialalnosci nierejestrowanej (225% min.),11137.50,PLN/kwartal,2027,biznes.gov.pl
+limity_podatkowe,Limit wplat IKZE za 2026 (osoba fizyczna),11304.00,PLN/rok,PIT za 2026,podatki.gov.pl
+limity_podatkowe,Limit wplat IKZE za 2026 (JDG),16956.00,PLN/rok,PIT za 2026,podatki.gov.pl
+limity_podatkowe,Limit amortyzacji/leasingu auta spalinowego (>=50 g CO2/km),100000.00,PLN,2026-2027,podatki.gov.pl
+nbp_live,Kurs sredni EUR/PLN (Tabela A NBP),4.4470,PLN/EUR,2026-12-18,nbp.pl
+nbp_live,Kurs sredni USD/PLN (Tabela A NBP),4.1458,PLN/USD,2026-12-18,nbp.pl
+terminy,Termin zgloszenia Maly ZUS Plus 2027,2027-02-01,data,przesuniety z nd 31.01,zus.pl
+terminy,Termin zmiany formy opodatkowania JDG 2027 (CEIDG),2027-02-22,data,przesuniety z sob 20.02,biznes.gov.pl
+terminy,Start Twoj e-PIT za 2026 rok,2027-02-15,data,2027,podatki.gov.pl
+terminy,Ostateczny termin zeznan PIT za 2026 rok,2027-04-30,data,2027,podatki.gov.pl

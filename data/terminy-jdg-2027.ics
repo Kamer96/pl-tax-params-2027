@@ -1,0 +1,161 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//DataRadar24//Terminy JDG ZUS PIT 2027 PL//PL
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Terminy JDG, ZUS i PIT 2027 (DataRadar24)
+X-WR-TIMEZONE:Europe/Warsaw
+BEGIN:VEVENT
+UID:dr24-2027-0101-ksef-placa-l4@dataradar24.com
+DTSTAMP:20261222T150000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Start 2027: KSeF mikrofirmy, placa minimalna 4 950 zl, nowe zasady L4
+DESCRIPTION:Wchodzi placa minimalna 4 950 zl brutto (32,30 zl/h), koniec zwolnienia KSeF do 10 000 zl i paragonow z NIP do 450 zl, oraz reforma L4 (Dz.U. 2026 poz. 26). Szczegoly: https://dataradar24.com/artykuly/zmiany-od-1-stycznia-2027-polska-podatki-zus-ksef-placa-minimalna/
+URL:https://dataradar24.com/artykuly/zmiany-od-1-stycznia-2027-polska-podatki-zus-ksef-placa-minimalna/
+END:VEVENT
+BEGIN:VEVENT
+UID:dr24-2027-0201-maly-zus-plus@dataradar24.com
+DTSTAMP:20261222T150000Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:Ostatni dzien zgloszenia Maly ZUS Plus 2027 (przesuniety z nd 31.01)
+DESCRIPTION:Termin zgloszenia w ZUS (kod 05 90) dla JDG z przychodem <= 120 000 zl za 2026 r. Tabela skladek: https://dataradar24.com/artykuly/skladki-zus-2027-jdg-duzy-zus-preferencyjny-maly-zus-plus-zdrowotna/
+URL:https://dataradar24.com/artykuly/skladki-zus-2027-jdg-duzy-zus-preferencyjny-maly-zus-plus-zdrowotna/
+END:VEVENT
+BEGIN:VEVENT
+UID:dr24-2027-0215-twoj-epit@dataradar24.com
+DTSTAMP:20261222T150000Z
+DTSTART;VALUE=DATE:20270215
+DTEND;VALUE=DATE:20270216
+SUMMARY:Start Twoj e-PIT 2027 (rozliczenie dochodow za 2026 r.)
+DESCRIPTION:Udostepnienie PIT-37/38/36/28 w e-Urzedzie Skarbowym na podatki.gov.pl. Poradnik zwrotow i ulg: https://dataradar24.com/artykuly/zwrot-podatku-pit-2027-kiedy-przelew-twoj-e-pit-status/
+URL:https://dataradar24.com/artykuly/zwrot-podatku-pit-2027-kiedy-przelew-twoj-e-pit-status/
+END:VEVENT
+BEGIN:VEVENT
+UID:dr24-2027-0222-zmiana-formy-jdg@dataradar24.com
+DTSTAMP:20261222T150000Z
+DTSTART;VALUE=DATE:20270222
+DTEND;VALUE=DATE:20270223
+SUMMARY:Ostatni dzien zmiany formy opodatkowania JDG na 2027 (CEIDG)
+DESCRIPTION:Przesuniety z soboty 20.02.2027 na poniedzialek 22.02.2027 dla firm z pierwszym przychodem w styczniu. Porownanie Skala vs Liniowy vs Ryczalt: https://dataradar24.com/artykuly/zmiana-formy-opodatkowania-jdg-2027-termin-22-lutego-skala-liniowy-ryczalt/
+URL:https://dataradar24.com/artykuly/zmiana-formy-opodatkowania-jdg-2027-termin-22-lutego-skala-liniowy-ryczalt/
+END:VEVENT
+BEGIN:VEVENT
+UID:dr24-2027-0430-pit-roczny@dataradar24.com
+DTSTAMP:20261222T150000Z
+DTSTART;VALUE=DATE:20270430
+DTEND;VALUE=DATE:20270501
+SUMMARY:Ostateczny termin PIT za 2026 (PIT-37/36/36L/28/38) i JPK_PKPiR
+DESCRIPTION:Ostatni dzien na zlozenie zeznan rocznych za 2026 r., zaplate ewentualnej doplaty oraz wysylke JPK_PKPiR/EWP I etapu. Kalkulator i poradniki: https://dataradar24.com/kalkulator/
+URL:https://dataradar24.com/kalkulator/
+END:VEVENT
+BEGIN:VEVENT
+UID:dr24-2027-01-zus-pit@dataradar24.com
+DTSTAMP:20261222T150000Z
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270121
+SUMMARY:Termin ZUS i zaliczki PIT (JDG) za grudzien 2026
+DESCRIPTION:Oplata skladek ZUS (DRA) i zaliczki PIT/ryczaltu za grudzien 2026. Aktualne stawki i kalkulator: https://dataradar24.com/kalkulator/
+URL:https://dataradar24.com/kalendarz-2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:dr24-2027-02-zus-pit@dataradar24.com
+DTSTAMP:20261222T150000Z
+DTSTART;VALUE=DATE:20270222
+DTEND;VALUE=DATE:20270223
+SUMMARY:Termin ZUS i zaliczki PIT (JDG) za styczen 2027
+DESCRIPTION:Oplata skladek ZUS (DRA) i zaliczki PIT/ryczaltu za styczen 2027. Uwaga: pierwsza wplata Duzy ZUS 2027 (2 052,15 zl z chorobowym) za styczen! Aktualne stawki i kalkulator: https://dataradar24.com/kalkulator/
+URL:https://dataradar24.com/kalendarz-2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:dr24-2027-03-zus-pit@dataradar24.com
+DTSTAMP:20261222T150000Z
+DTSTART;VALUE=DATE:20270322
+DTEND;VALUE=DATE:20270323
+SUMMARY:Termin ZUS i zaliczki PIT (JDG) za luty 2027
+DESCRIPTION:Oplata skladek ZUS (DRA) i zaliczki PIT/ryczaltu za luty 2027. Uwaga: wyzsza minimalna skladka zdrowotna 445,50 zl za luty 2027! Aktualne stawki i kalkulator: https://dataradar24.com/kalkulator/
+URL:https://dataradar24.com/kalendarz-2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:dr24-2027-04-zus-pit@dataradar24.com
+DTSTAMP:20261222T150000Z
+DTSTART;VALUE=DATE:20270420
+DTEND;VALUE=DATE:20270421
+SUMMARY:Termin ZUS i zaliczki PIT (JDG) za marzec 2027
+DESCRIPTION:Oplata skladek ZUS (DRA) i zaliczki PIT/ryczaltu za marzec 2027. Aktualne stawki i kalkulator: https://dataradar24.com/kalkulator/
+URL:https://dataradar24.com/kalendarz-2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:dr24-2027-05-zus-pit@dataradar24.com
+DTSTAMP:20261222T150000Z
+DTSTART;VALUE=DATE:20270520
+DTEND;VALUE=DATE:20270521
+SUMMARY:Termin ZUS i zaliczki PIT (JDG) za kwiecien 2027
+DESCRIPTION:Oplata skladek ZUS (DRA) i zaliczki PIT/ryczaltu za kwiecien 2027. Aktualne stawki i kalkulator: https://dataradar24.com/kalkulator/
+URL:https://dataradar24.com/kalendarz-2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:dr24-2027-06-zus-pit@dataradar24.com
+DTSTAMP:20261222T150000Z
+DTSTART;VALUE=DATE:20270621
+DTEND;VALUE=DATE:20270622
+SUMMARY:Termin ZUS i zaliczki PIT (JDG) za maj 2027
+DESCRIPTION:Oplata skladek ZUS (DRA) i zaliczki PIT/ryczaltu za maj 2027. Aktualne stawki i kalkulator: https://dataradar24.com/kalkulator/
+URL:https://dataradar24.com/kalendarz-2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:dr24-2027-07-zus-pit@dataradar24.com
+DTSTAMP:20261222T150000Z
+DTSTART;VALUE=DATE:20270720
+DTEND;VALUE=DATE:20270721
+SUMMARY:Termin ZUS i zaliczki PIT (JDG) za czerwiec 2027
+DESCRIPTION:Oplata skladek ZUS (DRA) i zaliczki PIT/ryczaltu za czerwiec 2027. Aktualne stawki i kalkulator: https://dataradar24.com/kalkulator/
+URL:https://dataradar24.com/kalendarz-2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:dr24-2027-08-zus-pit@dataradar24.com
+DTSTAMP:20261222T150000Z
+DTSTART;VALUE=DATE:20270820
+DTEND;VALUE=DATE:20270821
+SUMMARY:Termin ZUS i zaliczki PIT (JDG) za lipiec 2027
+DESCRIPTION:Oplata skladek ZUS (DRA) i zaliczki PIT/ryczaltu za lipiec 2027. Aktualne stawki i kalkulator: https://dataradar24.com/kalkulator/
+URL:https://dataradar24.com/kalendarz-2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:dr24-2027-09-zus-pit@dataradar24.com
+DTSTAMP:20261222T150000Z
+DTSTART;VALUE=DATE:20270920
+DTEND;VALUE=DATE:20270921
+SUMMARY:Termin ZUS i zaliczki PIT (JDG) za sierpien 2027
+DESCRIPTION:Oplata skladek ZUS (DRA) i zaliczki PIT/ryczaltu za sierpien 2027. Aktualne stawki i kalkulator: https://dataradar24.com/kalkulator/
+URL:https://dataradar24.com/kalendarz-2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:dr24-2027-10-zus-pit@dataradar24.com
+DTSTAMP:20261222T150000Z
+DTSTART;VALUE=DATE:20271020
+DTEND;VALUE=DATE:20271021
+SUMMARY:Termin ZUS i zaliczki PIT (JDG) za wrzesien 2027
+DESCRIPTION:Oplata skladek ZUS (DRA) i zaliczki PIT/ryczaltu za wrzesien 2027. Aktualne stawki i kalkulator: https://dataradar24.com/kalkulator/
+URL:https://dataradar24.com/kalendarz-2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:dr24-2027-11-zus-pit@dataradar24.com
+DTSTAMP:20261222T150000Z
+DTSTART;VALUE=DATE:20271122
+DTEND;VALUE=DATE:20271123
+SUMMARY:Termin ZUS i zaliczki PIT (JDG) za pazdziernik 2027
+DESCRIPTION:Oplata skladek ZUS (DRA) i zaliczki PIT/ryczaltu za pazdziernik 2027. Aktualne stawki i kalkulator: https://dataradar24.com/kalkulator/
+URL:https://dataradar24.com/kalendarz-2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:dr24-2027-12-zus-pit@dataradar24.com
+DTSTAMP:20261222T150000Z
+DTSTART;VALUE=DATE:20271220
+DTEND;VALUE=DATE:20271221
+SUMMARY:Termin ZUS i zaliczki PIT (JDG) za listopad 2027
+DESCRIPTION:Oplata skladek ZUS (DRA) i zaliczki PIT/ryczaltu za listopad 2027. Aktualne stawki i kalkulator: https://dataradar24.com/kalkulator/
+URL:https://dataradar24.com/kalendarz-2027/
+END:VEVENT
+END:VCALENDAR

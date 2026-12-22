@@ -1,0 +1,114 @@
+{
+  "schemaVersion": "pl-2027.1",
+  "publisher": "DataRadar24",
+  "license": "CC-BY-4.0 / MIT",
+  "sourcePortal": "https://dataradar24.com/dane/",
+  "verifiedDate": "2026-12-22",
+  "currency": "PLN",
+  "legalReferences": [
+    "Dz.U. 2026 poz. 1213 (minimalne wynagrodzenie 2027)",
+    "Dz.U. 2026 poz. 26 (reforma L4 / praca w drugim miejscu od 1.01.2027)",
+    "Monitor Polski poz. 1163 (limit odliczenia skladki zdrowotnej na liniowym 15 100 zl w 2027 r.)",
+    "Nowelizacja ustawy o VAT podpisana 16.12.2026 (kary KSeF odroczone do 1.01.2028)",
+    "Tabela NBP nr 191/A/NBP/2026 z 1.10.2026 (kurs EUR = 4,3770 PLN dla limitow 2027)"
+  ],
+  "minimumWage2027": {
+    "grossMonthlyPln": 4950.0,
+    "netStandardUoPPln": 3703.93,
+    "hourlyMinimumGrossPln": 32.3,
+    "employerTotalCostNoPpkPln": 5963.76,
+    "previousYearGrossPln": 4806.0,
+    "yoyIncreasePln": 144.0
+  },
+  "zusJdg2027": {
+    "projectedAverageWagePln": 10033.0,
+    "duzyZus": {
+      "basePln": 6019.8,
+      "emerytalnaPln": 1175.06,
+      "rentowaPln": 481.58,
+      "wypadkowa167Pln": 100.53,
+      "chorobowaDobrowolnaPln": 147.49,
+      "funduszPracyPln": 147.49,
+      "totalWithSicknessPln": 2052.15,
+      "totalWithoutSicknessPln": 1904.66
+    },
+    "preferencyjnyZus": {
+      "basePln": 1485.0,
+      "emerytalnaPln": 289.87,
+      "rentowaPln": 118.8,
+      "wypadkowa167Pln": 24.8,
+      "chorobowaDobrowolnaPln": 36.38,
+      "funduszPracyPln": 0.0,
+      "totalWithSicknessPln": 469.85,
+      "totalWithoutSicknessPln": 433.47
+    },
+    "malyZusPlus": {
+      "previousYearRevenueCapPln": 120000.0,
+      "minBusinessDaysPreviousYear": 60,
+      "registrationDeadline2027": "2027-02-01",
+      "deadlineShiftNote": "31 stycznia 2027 przypada w niedziele - termin przesuniety na poniedzialek 1 lutego 2027"
+    },
+    "healthContributionMinPln": {
+      "january2027Pln": 432.54,
+      "februaryToDecember2027Pln": 445.5,
+      "basePercentMinWage": 100
+    }
+  },
+  "taxThresholds2027": {
+    "pitTaxFreeAllowancePln": 30000.0,
+    "pitFirstBracketLimitPln": 120000.0,
+    "pitRatesPercent": [
+      12,
+      32
+    ],
+    "flatTaxRatePercent": 19,
+    "linearHealthDeductionLimitPln": 15100.0,
+    "citRatesPercent": [
+      9,
+      19
+    ],
+    "nbpEurOct1_2026Pln": 4.377,
+    "smallTaxpayerLimitPln": 8754000.0,
+    "ryczaltRevenueLimitPln": 8754000.0,
+    "ryczaltQuarterlyLimitPln": 875400.0,
+    "unregisteredActivityQuarterlyLimitPln": 11137.5,
+    "ikzeLimit2026IndividualPln": 11304.0,
+    "ikzeLimit2026JdgPln": 16956.0,
+    "carDeductionLimitCombustionPln": 100000.0,
+    "carDeductionLimitPhevUnder50gPln": 150000.0,
+    "carDeductionLimitEvPln": 225000.0
+  },
+  "keyDeadlines2027": [
+    {
+      "date": "2027-01-01",
+      "title": "Start KSeF dla mikrofirm (koniec limitu 10 000 zl i paragonow z NIP <=450 zl), placa minimalna 4 950 zl, nowe zasady L4"
+    },
+    {
+      "date": "2027-02-01",
+      "title": "Ostateczny termin zgloszenia do Malego ZUS Plus na 2027 (przesuniety z niedzieli 31.01.2027)"
+    },
+    {
+      "date": "2027-02-15",
+      "title": "Start uslugi Twoj e-PIT 2027 (rozliczenie za 2026 rok)"
+    },
+    {
+      "date": "2027-02-22",
+      "title": "Ostateczny termin zmiany formy opodatkowania JDG na 2027 w CEIDG przy przychodzie w styczniu (przesuniety z soboty 20.02.2027)"
+    },
+    {
+      "date": "2027-04-30",
+      "title": "Ostateczny termin zlozenia zeznan PIT-37, PIT-36, PIT-36L, PIT-28, PIT-38 oraz JPK_PKPiR/EWP I etapu za 2026 r."
+    },
+    {
+      "date": "2028-01-01",
+      "title": "Planowane wejscie w zycie administracyjnych kar pienieznych z art. 106ni za bledy w KSeF"
+    }
+  ],
+  "nbpLiveReference": {
+    "tableDate": "2026-12-18",
+    "EUR": 4.447,
+    "USD": 4.1458,
+    "NOK": 0.4146
+  },
+  "sha256": "9eafdaa78d038e01c088ce49f12278496a6cc1f4d1a5ac38d51bfd0160c7ca8f"
+}
